@@ -1,0 +1,5 @@
+Product #,Description,UOM,Type,Rep. Cost,Currency
+BLT-001,Hex Bolt M8,Each,Products,12.50,USD
+NUT-002,Hex Nut M8,Box,Products,4.20,USD
+WSH-003,Flat Washer M8,,,1.10,
+,Row with no product number (will be rejected),Each,Products,2.00,USD
